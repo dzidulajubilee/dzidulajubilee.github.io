@@ -101,7 +101,9 @@ table { border-collapse: collapse; }
 .brand-mark::after { content: ""; position: absolute; inset: 2px 2px auto auto; width: 4px; height: 4px; background: var(--cable); border-radius: 1px; }
 .nav-links { display: flex; gap: 28px; font-size: 14px; color: var(--ink-2); }
 .nav-links a { transition: color 160ms var(--ease); }
-.nav-links a:hover { color: var(--ink); }
+.nav-links a { position: relative; }
+.nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--ink); }
+.nav-links a[aria-current="page"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: -20px; height: 2px; background: var(--cable); }
 .nav .btn { margin-left: auto; }
 
 /* Buttons */
@@ -295,7 +297,7 @@ h3 { font-size: 18px; line-height: 26px; font-weight: 500; }
 .count { font-size: 12px; color: var(--ink-3); margin-right: 8px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .count span { color: var(--ink); }
 .icon-btn {
-  display: grid; place-items: center; width: 36px; height: 36px; border-radius: 8px;
+  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px;
   background: var(--sheet); border: 1px solid var(--line-strong); color: var(--ink-2);
   transition: background-color 160ms var(--ease), color 160ms var(--ease), transform 120ms var(--ease);
 }
@@ -395,7 +397,7 @@ h3 { font-size: 18px; line-height: 26px; font-weight: 500; }
 
 /* Tablet: the sheet column folds into the header */
 @media (max-width: 1100px) {
-  .hero { grid-template-columns: 1fr; min-height: 0; gap: 48px; padding-top: 64px; }
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 48px; padding-top: 64px; }
   h1 { font-size: 46px; max-width: 18ch; }
   .sheet-head { grid-template-columns: 1fr; gap: 12px; }
   .sheet-no { display: flex; gap: 12px; }
@@ -411,7 +413,12 @@ h3 { font-size: 18px; line-height: 26px; font-weight: 500; }
 /* Phone */
 @media (max-width: 680px) {
   .wrap { padding: 0 16px; }
-  .nav-links { display: none; }
+  html { scroll-padding-top: 112px; }
+  .nav-inner { flex-wrap: wrap; gap: 8px 16px; height: auto; padding-top: 12px; padding-bottom: 0; }
+  .nav-links { order: 3; width: 100%; gap: 20px; overflow-x: auto; scrollbar-width: none; padding-bottom: 12px; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { flex: none; }
+  .nav-links a[aria-current="page"]::after { bottom: -12px; }
   .hero { padding-top: 40px; padding-bottom: 32px; gap: 40px; }
   h1 { font-size: 36px; line-height: 1.1; }
   .lede { font-size: 16px; line-height: 26px; }
