@@ -3,171 +3,182 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dzidula Gati · Network and security engineer</title>
-  <meta name="description" content="Dzidula Gati designs and builds networks for organisations, secures their systems and writes the disaster recovery plans that keep them running. Author of open source security tooling for Suricata and Wazuh.">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#0b0d14">
-  <meta property="og:title" content="Dzidula Gati · Network and security engineer">
-  <meta property="og:description" content="Networks designed, segmented and secured, with disaster recovery plans that hold up on a bad day.">
+  <title>Dzidula Gati · Systems and infrastructure engineer</title>
+  <meta name="description" content="Dzidula Gati designs, builds and secures network and systems infrastructure, from the architecture proposal to the running platform. Author of open source security tooling for Suricata and Wazuh.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f3f2ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1012" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Dzidula Gati · Systems and infrastructure engineer">
+  <meta property="og:description" content="Network and systems infrastructure, designed, built and secured, with recovery plans that hold up on a bad day.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dzidulajubilee.github.io/">
   <meta property="og:image" content="https://dzidulajubilee.github.io/assets/img/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="628">
-  <meta property="og:image:alt" content="Dzidula Gati, network and security engineer, next to a 3D render of an enterprise campus network">
+  <meta property="og:image:alt" content="Dzidula Gati, systems and infrastructure engineer">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/IBMPlexSans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <a class="skip" href="#services">Skip to content</a>
+  <a class="skip" href="#work">Skip to content</a>
 
   <header class="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="Dzidula Gati, home">Dzidula Gati</a>
+      <a class="brand" href="#top" aria-label="Dzidula Gati, home"><span class="brand-mark" aria-hidden="true"></span>Dzidula Gati</a>
       <nav class="nav-links" aria-label="Sections">
-        <a href="#services">What I do</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
         <a href="#tools">Tools</a>
-        <a href="#technology">Technology</a>
-        <a href="#about">About</a>
+        <a href="#stack">Stack</a>
       </nav>
-      <a class="btn btn-quiet btn-sm" href="#contact">Contact</a>
+      <a class="btn btn-ink btn-sm" href="#contact">Contact</a>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero -->
-    <section class="hero">
-      <div id="scene" aria-hidden="true"></div>
-      <div class="wrap hero-inner">
+    <!-- Hero: one drawing sheet -->
+    <section class="hero wrap">
       <div class="hero-text">
-        <p class="eyebrow mono">Network and security engineer</p>
-        <h1>I build networks for organisations and keep them secure</h1>
-        <p class="lede">I'm Dzidula Gati. I design segmented networks, harden the systems on them, put detection where it counts, and write the disaster recovery plans that get a site back up when something fails.</p>
+        <p class="role mono">Systems and infrastructure engineer</p>
+        <h1>I design infrastructure, build it, and keep it secure</h1>
+        <p class="lede">I'm Dzidula Gati. I assess what an organisation runs today, propose what it should run instead, then lead the build: segmented networks, high-availability virtualisation, backup, monitoring and detection. Currently across four countries.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#contact">Get in touch</a>
-          <a class="btn btn-quiet" href="#services">What I do</a>
+          <a class="btn btn-ink" href="#contact">Get in touch</a>
+          <a class="btn btn-line" href="#experience">Experience</a>
         </div>
+        <dl class="facts">
+          <div><dt>Cluster size</dt><dd>6+ nodes</dd></div>
+          <div><dt>Backup tier</dt><dd>~20 TB</dd></div>
+          <div><dt>Countries</dt><dd>4</dd></div>
+        </dl>
       </div>
 
-      <!-- Moment: example network designs, generic, not any real site -->
-      <figure class="console designs carousel" data-autoplay="6000" tabindex="0" aria-roledescription="carousel" aria-label="Example network designs">
-        <div class="console-bar">
-          <span class="console-title" data-title>Segmented office</span>
-          <span class="live mono muted">Example designs</span>
+      <figure class="sheet" aria-labelledby="sheet-cap">
+        <div class="sheet-draw">
+          <svg class="dwg" viewBox="0 0 640 452" role="img" aria-labelledby="dwg-t dwg-d">
+            <title id="dwg-t">Example design: high-availability virtualisation platform</title>
+            <desc id="dwg-d">Remote staff and third-party engineers reach the platform through a ZTNA gateway, behind an active and standby firewall pair and a core switch. Six Proxmox nodes share two Corosync rings, one for management and one dedicated failover ring. A primary backup server on SSD syncs to a secondary on ZFS RAID10.</desc>
+
+            <!-- links -->
+            <g class="ln">
+              <path d="M150 54 H230"/>
+              <path d="M330 54 H372"/>
+              <path d="M438 76 V106"/>
+              <path d="M438 140 V164"/>
+              <path d="M438 198 V222 H70 V246 M156 222 V246 M242 222 V246 M328 222 V246 M414 222 V246 M500 222 V246"/>
+            </g>
+            <g class="ln ln-std"><path d="M500 76 V92 H546 V106"/></g>
+
+            <!-- Corosync rings -->
+            <g class="ring ring0"><path d="M70 290 V304 H500 V290 M156 290 V304 M242 290 V304 M328 290 V304 M414 290 V304"/></g>
+            <g class="ring ring1"><path d="M84 290 V320 H486 V290 M170 290 V320 M256 290 V320 M342 290 V320 M428 290 V320"/></g>
+            <text class="tag" x="512" y="308">ring 0 · management</text>
+            <text class="tag tag-hot" x="512" y="324">ring 1 · failover</text>
+
+            <!-- backup -->
+            <g class="ln"><path d="M242 320 V356"/></g>
+            <g class="ln ln-hot"><path d="M302 378 H366"/></g>
+            <text class="tag" x="334" y="370" text-anchor="middle">sync</text>
+
+            <!-- nodes -->
+            <g class="bx"><rect x="20" y="32" width="130" height="44" rx="6"/><text x="85" y="52" class="t" text-anchor="middle">Remote staff</text><text x="85" y="67" class="s" text-anchor="middle">3rd-party engineers</text></g>
+            <g class="bx bx-key"><rect x="230" y="32" width="100" height="44" rx="6"/><text x="280" y="52" class="t" text-anchor="middle">ZTNA</text><text x="280" y="67" class="s" text-anchor="middle">identity-aware</text></g>
+            <g class="bx"><rect x="372" y="32" width="132" height="44" rx="6"/><text x="438" y="59" class="t" text-anchor="middle">Edge</text></g>
+            <g class="bx"><rect x="384" y="106" width="108" height="34" rx="6"/><text x="438" y="128" class="t" text-anchor="middle">FW active</text></g>
+            <g class="bx bx-std"><rect x="500" y="106" width="108" height="34" rx="6"/><text x="554" y="128" class="t" text-anchor="middle">FW standby</text></g>
+            <g class="bx"><rect x="384" y="164" width="108" height="34" rx="6"/><text x="438" y="186" class="t" text-anchor="middle">Core switch</text></g>
+            <text class="tag" x="500" y="186">802.1Q trunk</text>
+
+            <g class="pve">
+              <rect x="34" y="246" width="72" height="44" rx="6"/><text x="70" y="266" class="t" text-anchor="middle">pve-01</text><text x="70" y="281" class="s" text-anchor="middle">node</text>
+              <rect x="120" y="246" width="72" height="44" rx="6"/><text x="156" y="266" class="t" text-anchor="middle">pve-02</text><text x="156" y="281" class="s" text-anchor="middle">node</text>
+              <rect x="206" y="246" width="72" height="44" rx="6"/><text x="242" y="266" class="t" text-anchor="middle">pve-03</text><text x="242" y="281" class="s" text-anchor="middle">node</text>
+              <rect x="292" y="246" width="72" height="44" rx="6"/><text x="328" y="266" class="t" text-anchor="middle">pve-04</text><text x="328" y="281" class="s" text-anchor="middle">node</text>
+              <rect x="378" y="246" width="72" height="44" rx="6"/><text x="414" y="266" class="t" text-anchor="middle">pve-05</text><text x="414" y="281" class="s" text-anchor="middle">node</text>
+              <rect x="464" y="246" width="72" height="44" rx="6"/><text x="500" y="266" class="t" text-anchor="middle">pve-06</text><text x="500" y="281" class="s" text-anchor="middle">node</text>
+            </g>
+            <text class="tag" x="20" y="344">Proxmox VE cluster · HA · RBAC</text>
+
+            <g class="bx"><rect x="182" y="356" width="120" height="44" rx="6"/><text x="242" y="376" class="t" text-anchor="middle">PBS primary</text><text x="242" y="391" class="s" text-anchor="middle">SSD datastore</text></g>
+            <g class="bx"><rect x="366" y="356" width="140" height="44" rx="6"/><text x="436" y="376" class="t" text-anchor="middle">PBS secondary</text><text x="436" y="391" class="s" text-anchor="middle">ZFS RAID10 · ~20 TB</text></g>
+
+            <!-- dimension: cluster width -->
+            <g class="dim"><path d="M34 426 H536 M34 420 V432 M536 420 V432"/></g>
+            <text class="tag" x="285" y="444" text-anchor="middle">6 nodes, no single point of failure</text>
+          </svg>
         </div>
-        <div class="slides-stage">
-          <div class="slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 4: Segmented office" data-name="Segmented office" data-caption="Staff, servers and visitors only reach each other through firewall rules">
-            <svg class="topo-svg" viewBox="0 0 480 340" role="img" aria-label="Internet to a firewall, then a switch feeding three separate groups: staff, servers and visitors">
-              <g class="wire"><path d="M240 60 V100 M240 144 V184 M240 228 V248 M88 248 H392 M88 248 V272 M240 248 V272 M392 248 V272"/></g>
-              <g class="node"><rect x="180" y="16" width="120" height="44" rx="8"/><text x="240" y="43" class="n-t" text-anchor="middle">Internet</text></g>
-              <g class="node node-key"><rect x="180" y="100" width="120" height="44" rx="8"/><text x="240" y="127" class="n-t" text-anchor="middle">Firewall</text></g>
-              <g class="node"><rect x="180" y="184" width="120" height="44" rx="8"/><text x="240" y="211" class="n-t" text-anchor="middle">Switch</text></g>
-              <g class="zone"><rect x="24" y="272" width="128" height="44" rx="8"/><text x="88" y="299" class="n-t" text-anchor="middle">Staff</text></g>
-              <g class="zone"><rect x="176" y="272" width="128" height="44" rx="8"/><text x="240" y="299" class="n-t" text-anchor="middle">Servers</text></g>
-              <g class="zone"><rect x="328" y="272" width="128" height="44" rx="8"/><text x="392" y="299" class="n-t" text-anchor="middle">Visitors</text></g>
-            </svg>
-          </div>
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 4: Redundant edge" aria-hidden="true" data-name="Redundant edge" data-caption="Two internet links and a standby firewall, so one failure is not an outage">
-            <svg class="topo-svg" viewBox="0 0 480 340" role="img" aria-label="Two internet providers feed an active firewall and a standby firewall, both connected to the core switch">
-              <g class="wire"><path d="M100 60 V96 M380 60 V96 M100 96 H380 M110 96 V128 M110 180 V220 H220 V256"/></g>
-              <g class="wire wire-dr"><path d="M370 96 V128 M370 180 V220 H260 V256"/></g>
-              <g class="node"><rect x="40" y="16" width="120" height="44" rx="8"/><text x="100" y="43" class="n-t" text-anchor="middle">ISP A</text></g>
-              <g class="node"><rect x="320" y="16" width="120" height="44" rx="8"/><text x="380" y="43" class="n-t" text-anchor="middle">ISP B</text></g>
-              <g class="node"><rect x="40" y="128" width="140" height="52" rx="8"/><text x="110" y="151" class="n-t" text-anchor="middle">Firewall</text><text x="110" y="168" class="n-s" text-anchor="middle">active</text></g>
-              <g class="node node-dr"><rect x="300" y="128" width="140" height="52" rx="8"/><text x="370" y="151" class="n-t" text-anchor="middle">Firewall</text><text x="370" y="168" class="n-s" text-anchor="middle">standby</text></g>
-              <g class="node"><rect x="170" y="256" width="140" height="44" rx="8"/><text x="240" y="283" class="n-t" text-anchor="middle">Core switch</text></g>
-            </svg>
-          </div>
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 4: Multi-site VPN" aria-hidden="true" data-name="Multi-site VPN" data-caption="Branches and remote staff joined to head office over encrypted tunnels">
-            <svg class="topo-svg" viewBox="0 0 480 340" role="img" aria-label="Head office as a VPN hub with encrypted tunnels to two branches and remote staff">
-              <g class="wire wire-dr"><path d="M240 92 L88 248 M240 92 V248 M240 92 L392 248"/></g>
-              <g class="node node-key"><rect x="160" y="40" width="160" height="52" rx="8"/><text x="240" y="63" class="n-t" text-anchor="middle">Head office</text><text x="240" y="80" class="n-s" text-anchor="middle">VPN hub</text></g>
-              <g class="zone"><rect x="24" y="248" width="128" height="44" rx="8"/><text x="88" y="275" class="n-t" text-anchor="middle">Branch A</text></g>
-              <g class="zone"><rect x="176" y="248" width="128" height="44" rx="8"/><text x="240" y="275" class="n-t" text-anchor="middle">Branch B</text></g>
-              <g class="zone"><rect x="328" y="248" width="128" height="44" rx="8"/><text x="392" y="275" class="n-t" text-anchor="middle">Remote staff</text></g>
-            </svg>
-          </div>
-          <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 4: Industrial layers" aria-hidden="true" data-name="Industrial layers" data-caption="Plant equipment kept apart from the business network, with a buffer zone between">
-            <svg class="topo-svg" viewBox="0 0 480 340" role="img" aria-label="Four layers from top to bottom: business network, DMZ, control systems and field devices, with firewalls between the upper layers">
-              <g class="wire"><path d="M240 68 V100 M240 152 V184 M240 236 V268"/></g>
-              <g class="zone"><rect x="24" y="16" width="432" height="52" rx="8"/><text x="44" y="47" class="n-t">Business network</text></g>
-              <g class="zone"><rect x="24" y="100" width="432" height="52" rx="8"/><text x="44" y="131" class="n-t">DMZ</text></g>
-              <g class="zone"><rect x="24" y="184" width="432" height="52" rx="8"/><text x="44" y="215" class="n-t">Control systems</text></g>
-              <g class="zone"><rect x="24" y="268" width="432" height="52" rx="8"/><text x="44" y="299" class="n-t">Field devices</text></g>
-              <g class="fw"><rect x="196" y="74" width="88" height="20" rx="4"/><text x="240" y="88" text-anchor="middle">firewall</text></g>
-              <g class="fw"><rect x="196" y="158" width="88" height="20" rx="4"/><text x="240" y="172" text-anchor="middle">firewall</text></g>
-            </svg>
-          </div>
-        </div>
-        <div class="designs-foot">
-          <p class="caption" data-caption aria-live="polite">Staff, servers and visitors only reach each other through firewall rules</p>
-          <div class="slides-ctrl">
-            <span class="count mono"><span data-count>01</span> / 04</span>
-            <button class="icon-btn" data-prev aria-label="Previous design"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-            <button class="icon-btn" data-next aria-label="Next design"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-          </div>
-        </div>
+        <table class="title-block mono" aria-label="Drawing details">
+          <tr><th>Drawing</th><td colspan="3" id="sheet-cap">HA virtualisation platform</td></tr>
+          <tr><th>Type</th><td>Example design</td><th>Rev</th><td class="hot">C</td></tr>
+          <tr><th>Drawn</th><td>D. Gati</td><th>Sheet</th><td>1 / 1</td></tr>
+        </table>
       </figure>
-      </div>
-      <div class="hud" aria-live="polite">
-        <div class="hud-text">
-          <p class="hud-name"><span class="mono muted">Example design <span data-count>01</span> / 04</span><b data-name>Segmented office</b></p>
-          <p class="hud-cap" data-cap>Staff, servers and visitors only reach each other through firewall rules</p>
-        </div>
-        <div class="slides-ctrl">
-          <button class="icon-btn" data-prev aria-label="Previous design"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-          <button class="icon-btn" data-next aria-label="Next design"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-        </div>
-      </div>
     </section>
 
-    <!-- What I do -->
-    <section id="services" class="section wrap">
-      <header class="section-head">
-        <h2>What I do</h2>
-        <p>Hands-on work, from the cabling plan to the runbook. I build it, I document it, and I make sure the next person can run it.</p>
+    <!-- Sheet 01: What I do -->
+    <section id="work" class="section wrap">
+      <header class="sheet-head">
+        <p class="sheet-no mono"><span>Sheet 01</span>Scope</p>
+        <div>
+          <h2>What I do</h2>
+          <p>Hands-on work, from the vendor shortlist to the runbook. I build it, I document it, and I make sure the next person can run it.</p>
+        </div>
       </header>
 
-      <div class="services">
-        <article class="service">
-          <h3>Network design and segmentation</h3>
-          <p>I lay out networks so a problem in one place can't spread to the rest. I group devices into zones by what they are and who uses them, and only firewall policy can connect those zones.</p>
+      <div class="scope">
+        <article>
+          <p class="ref mono">01.1</p>
+          <h3>Infrastructure and security engineering</h3>
+          <p>Architecture and modernisation of networks and platforms. I replace what is obsolete or unsupported, keep what still fits, and design out single points of failure.</p>
           <ul class="points">
-            <li>VLAN design, inter-zone policy, NAT and site-to-site and remote-access VPN</li>
-            <li>Juniper SRX and UniFi gateways, switching and wireless</li>
-            <li>Redundant DNS behind a virtual IP, with local name resolution that survives failover</li>
+            <li>Network segmentation, access control and ZTNA</li>
+            <li>Virtualisation, high availability, backup and recovery</li>
+            <li>Monitoring, SIEM and SOAR</li>
           </ul>
         </article>
-        <article class="service">
-          <h3>Securing systems</h3>
-          <p>Hardening, review and detection. I read firewalls rule by rule, find what is open that shouldn't be, and put IDS and SIEM where they'll catch what matters.</p>
+        <article>
+          <p class="ref mono">01.2</p>
+          <h3>Technology and vendor evaluation</h3>
+          <p>I test platforms, equipment and vendors against what the organisation needs: supportability, compatibility, security, scale and performance. Then I write the proposal for approval.</p>
           <ul class="points">
-            <li>Firewall and NAT audits from live counters, separating live rules from dead ones</li>
-            <li>Suricata and Wazuh deployments, tied to threat intel and case management</li>
-            <li>Trusted mail for alerts: SPF, DKIM and DMARC, so warnings actually arrive</li>
+            <li>Assessment of legacy environments</li>
+            <li>Architecture and technology proposals</li>
+            <li>Lead implementation after sign-off</li>
           </ul>
         </article>
-        <article class="service">
-          <h3>Infrastructure and virtualisation</h3>
-          <p>The platforms everything else runs on, set up to stay up. When they do fail, I find out why.</p>
+        <article>
+          <p class="ref mono">01.3</p>
+          <h3>ISO/IEC 27001 audit and risk</h3>
+          <p>I work with internal and external auditors, prepare the evidence, close findings, and turn technical risk into recommendations the business can act on.</p>
           <ul class="points">
-            <li>Proxmox VE clusters with HA, SDN and ZFS, and offsite backup</li>
-            <li>Root-cause investigations written up as incident reports with mitigations</li>
-            <li>Windows Server and Active Directory, Linux services, monitoring with Prometheus and Grafana</li>
+            <li>Audit preparation and corrective actions</li>
+            <li>Security gap and risk assessments</li>
+            <li>SOPs and emergency operations procedures</li>
+          </ul>
+        </article>
+        <article>
+          <p class="ref mono">01.4</p>
+          <h3>Training and security awareness</h3>
+          <p>I train technical and non-technical teams on the policies that keep a network safe, and SOC analysts on how to triage and escalate.</p>
+          <ul class="points">
+            <li>Phishing prevention and access management</li>
+            <li>Incident awareness and secure technology use</li>
+            <li>Analyst triage, escalation and incident handling</li>
           </ul>
         </article>
       </div>
 
       <article class="drp">
         <div class="drp-text">
+          <p class="ref mono">01.5</p>
           <h3>Network disaster recovery plans</h3>
-          <p>This is the work I'm proudest of. A plan that only exists in someone's head fails the day that person is away. I write recovery plans that someone else can follow under pressure. They say what fails, what takes over, who does what and in which order, and how to prove the standby works before you need it.</p>
+          <p>This is the work I'm proudest of. A plan that only exists in someone's head fails the day that person is away. I write recovery plans that someone else can follow under pressure: what fails, what takes over, who does what and in which order, and how to prove the standby works before you need it.</p>
           <ul class="points">
             <li>Standby equipment that carries the live configuration</li>
             <li>Recovery steps in order, with checks after every step</li>
-            <li>Inventory, contacts and configuration sources kept inside the plan</li>
             <li>Tests that prove the standby works, run before an outage instead of during one</li>
           </ul>
         </div>
@@ -187,35 +198,135 @@
       </article>
     </section>
 
+    <!-- Sheet 02: Experience as a revision history -->
+    <section id="experience" class="section wrap">
+      <header class="sheet-head">
+        <p class="sheet-no mono"><span>Sheet 02</span>Revisions</p>
+        <div>
+          <h2>Experience</h2>
+          <p>Each role built on the last: campus systems, then a security operations practice, then multi-country infrastructure.</p>
+        </div>
+      </header>
+
+      <ol class="revs">
+        <li class="rev rev-now">
+          <div class="rev-id mono"><span class="rev-letter">C</span><span>2025 – present</span></div>
+          <div class="rev-body">
+            <h3>IT and Systems Engineer</h3>
+            <p class="org">PAIX Datacentres · Ghana, Kenya, Rwanda, Djibouti</p>
+            <ul class="points">
+              <li>Design and modernise network and systems infrastructure across four countries, aligned with operational and business requirements</li>
+              <li>Evaluate and recommend platforms, network equipment and vendors, write the proposals, then lead implementation, configuration and deployment</li>
+              <li>Design and enforce segmentation and access controls, with ZTNA for remote employees and third-party engineers</li>
+              <li>Own hardening, patching and endpoint protection, and build in redundancy to cut single points of failure and recovery time</li>
+            </ul>
+          </div>
+        </li>
+        <li class="rev">
+          <div class="rev-id mono"><span class="rev-letter">B</span><span>2024 – 2025</span></div>
+          <div class="rev-body">
+            <h3>Cybersecurity Engineer</h3>
+            <p class="org">Oduma Solutions</p>
+            <ul class="points impact">
+              <li><b>Detection clients could rely on.</b> Configured and tuned Wazuh and Logpoint SIEM, triaged alerts and hunted threats, so real incidents stood out from the noise</li>
+              <li><b>Analyst time back for investigation.</b> Built SOAR workflows that took repetitive tasks off the team and made incident handling faster</li>
+              <li><b>Clients back on their feet after incidents.</b> Supported them through containment, remediation and external incident response</li>
+              <li><b>Response that didn't depend on who was on shift.</b> Wrote the SOPs and emergency operations procedures, and led vendor engagements so suppliers delivered to the client's technical and security requirements</li>
+            </ul>
+          </div>
+        </li>
+        <li class="rev">
+          <div class="rev-id mono"><span class="rev-letter">A</span><span>2022 – 2023</span></div>
+          <div class="rev-body">
+            <h3>Systems Administrator</h3>
+            <p class="org">Ho Technical University</p>
+            <ul class="points impact">
+              <li><b>Network problems found from data, not complaints.</b> Ran campus monitoring with Smokeping, Cacti and LibreNMS, giving IT a view of latency, traffic and device health</li>
+              <li><b>More services on less hardware.</b> Deployed and supported VMware ESXi, Proxmox and Hyper-V hosts</li>
+              <li><b>No shared Wi-Fi password.</b> Put wireless access behind RADIUS, so each person signs in with their own account and access can be withdrawn individually</li>
+              <li><b>Less for an attacker to use.</b> Set up Active Directory and Group Policy, and audited accounts and GPOs to remove risky access and settings</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Sheet 03: Projects -->
+    <section id="projects" class="section wrap">
+      <header class="sheet-head">
+        <p class="sheet-no mono"><span>Sheet 03</span>Details</p>
+        <div>
+          <h2>Selected projects</h2>
+          <p>Builds I designed and delivered end to end.</p>
+        </div>
+      </header>
+
+      <div class="projects">
+        <article class="proj proj-wide">
+          <p class="ref mono">03.1 · Virtualisation</p>
+          <h3>Proxmox high-availability environments</h3>
+          <p>Proxmox VE clusters of six or more nodes with role-based access, using dual-ring Corosync so cluster traffic runs on its own network, apart from a dedicated failover ring. Backups land on an SSD primary that syncs to a ZFS RAID10 secondary of about 20 TB for long-term retention, with the workflows automated.</p>
+          <p class="spec mono"><span>Proxmox VE</span><span>Corosync</span><span>Proxmox Backup Server</span><span>ZFS</span></p>
+        </article>
+        <article class="proj">
+          <p class="ref mono">03.2 · Security operations</p>
+          <h3>Security operations centre, design and build</h3>
+          <p>Led a SOC build from sizing and buying the servers, storage and network hardware to log ingestion, alerting and analyst tooling. Wrote and delivered the training on triage, escalation and incident handling.</p>
+          <p class="spec mono"><span>Hardware sizing</span><span>SIEM</span><span>Runbooks</span></p>
+        </article>
+        <article class="proj">
+          <p class="ref mono">03.3 · Access</p>
+          <h3>From VPN to ZTNA, and segmentation</h3>
+          <p>Helped organisations replace legacy VPN with identity-aware, least-privilege access. Designed segmented multi-vendor networks carrying many VLANs over shared trunks.</p>
+          <p class="spec mono"><span>UniFi</span><span>Alta Labs</span><span>HP/Aruba</span><span>Juniper</span><span>Sophos</span><span>Cisco</span><span>MikroTik</span></p>
+        </article>
+        <article class="proj">
+          <p class="ref mono">03.4 · Automation</p>
+          <h3>Security operations automation</h3>
+          <p>Built the Wazuh–Casebender integration, moved TheHive integration from version 4 to 5, and wired threat-intel feeds through Shuffle and n8n.</p>
+          <p class="spec mono"><span>Wazuh</span><span>TheHive</span><span>Shuffle</span><span>n8n</span></p>
+        </article>
+        <article class="proj">
+          <p class="ref mono">03.5 · Operations</p>
+          <h3>Schedule Master</h3>
+          <p>A web app that builds monthly shift rosters checked against staffing levels, rest periods and leave, emails each person their shifts, and runs behind nginx and HTTPS as a systemd service.</p>
+          <p class="spec mono"><span>Web app</span><span>nginx</span><span>systemd</span></p>
+        </article>
+      </div>
+    </section>
+
     <!-- Tools slideshow -->
     <section id="tools" class="section wrap">
-      <header class="section-head">
-        <h2>Security tooling</h2>
-        <p>Open source tools I wrote for teams that can't send their logs to someone else's cloud. Most install as one package and need nothing from the internet at runtime.</p>
+      <header class="sheet-head">
+        <p class="sheet-no mono"><span>Sheet 04</span>Instruments</p>
+        <div>
+          <h2>Tools I've built</h2>
+          <p>Open source tools for teams that keep their data on their own servers: detection, threat intel, and reports on the platforms they run. Most install in one step and need nothing from the internet at runtime.</p>
+        </div>
       </header>
 
       <div class="slides carousel" id="slides" role="region" aria-roledescription="carousel" aria-label="Security tools" tabindex="0">
         <div class="slides-stage">
 
-          <article class="slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 5: Pantomath">
+          <article class="slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 6: OmenWatch">
             <div class="slide-text">
-              <div class="meta mono"><span>Python · SQLite</span><span>v1.3.1</span></div>
-              <h3>Pantomath</h3>
-              <p>A threat-intel aggregator. It polls the feeds you choose, scores severity, pulls out CVEs, IPs, hashes and emails, and flags what affects the products you actually run.</p>
+              <div class="meta mono"><span>Python · SQLite</span><span>v2.0.0</span></div>
+              <h3>OmenWatch</h3>
+              <p>A self-hosted threat-intel dashboard, formerly Pantomath. It polls the feeds you choose, scores severity, pulls out CVEs, IPs, hashes and emails, and marks what affects the products you actually run.</p>
               <ul class="points">
-                <li>Marks anything on CISA's Known Exploited Vulnerabilities catalogue</li>
-                <li>IOC database from abuse.ch and AbuseIPDB feeds, with a lookup API for SIEMs</li>
-                <li>Wazuh integration that alerts when an agent touches a known indicator</li>
+                <li>Marks anything on CISA's Known Exploited Vulnerabilities catalogue, with CISA's fix-by date</li>
+                <li>IOC database with a versioned lookup API and keys that only SIEMs can use</li>
+                <li><a href="https://github.com/dzidulajubilee/wazuh-omenwatch-integration">Wazuh integration</a> that raises an alert when an observable is a known indicator</li>
               </ul>
-              <a class="link" href="https://github.com/dzidulajubilee/Pantomath">github.com/dzidulajubilee/Pantomath<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              <a class="link" href="https://github.com/dzidulajubilee/OmenWatch">dzidulajubilee/OmenWatch<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
             </div>
             <div class="slide-visual shot">
-              <img src="assets/img/pantomath-dashboard.webp" width="1440" height="900" loading="lazy" decoding="async"
-                   alt="Pantomath dashboard showing items that affect the stack, critical advisories marked Exploited, and source health">
+              <img src="assets/img/omenwatch-dashboard.webp" width="1440" height="900" loading="lazy" decoding="async"
+                alt="OmenWatch dashboard with sample data: items that affect the stack, critical and high counts, a sightings chart and source health">
             </div>
           </article>
 
-          <article class="slide" role="group" aria-roledescription="slide" aria-label="2 of 5: Heimdall" aria-hidden="true">
+          <article class="slide" role="group" aria-roledescription="slide" aria-label="2 of 6: Heimdall" aria-hidden="true">
             <div class="slide-text">
               <div class="meta mono"><span>Python · JS</span><span>v1.4.3</span></div>
               <h3>Heimdall</h3>
@@ -225,7 +336,7 @@
                 <li>Signature knowledge base linked to CVEs and MITRE ATT&amp;CK</li>
                 <li>Suppression at ingest, webhooks, and roles enforced at the API</li>
               </ul>
-              <a class="link" href="https://github.com/dzidulajubilee/Heimdall">github.com/dzidulajubilee/Heimdall<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              <a class="link" href="https://github.com/dzidulajubilee/Heimdall">dzidulajubilee/Heimdall<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
             </div>
             <div class="slide-visual panel">
               <div class="console-bar">
@@ -239,7 +350,7 @@
             </div>
           </article>
 
-          <article class="slide" role="group" aria-roledescription="slide" aria-label="3 of 5: Watcher" aria-hidden="true">
+          <article class="slide" role="group" aria-roledescription="slide" aria-label="3 of 6: Watcher" aria-hidden="true">
             <div class="slide-text">
               <div class="meta mono"><span>Python · JS</span><span>v1.7.3</span></div>
               <h3>Watcher</h3>
@@ -249,7 +360,7 @@
                 <li>Coverage-gap view of signatures that fire most and have no explanation yet</li>
                 <li>Charts over 24 hours to 90 days, and webhooks with per-signature cooldown</li>
               </ul>
-              <a class="link" href="https://github.com/dzidulajubilee/Watcher">github.com/dzidulajubilee/Watcher<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+              <a class="link" href="https://github.com/dzidulajubilee/Watcher">dzidulajubilee/Watcher<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
             </div>
             <div class="slide-visual panel">
               <div class="console-bar">
@@ -272,7 +383,52 @@
             </div>
           </article>
 
-          <article class="slide" role="group" aria-roledescription="slide" aria-label="4 of 5: Wazuh integrations" aria-hidden="true">
+          <article class="slide" role="group" aria-roledescription="slide" aria-label="4 of 6: PVE Reports Engine" aria-hidden="true">
+            <div class="slide-text">
+              <div class="meta mono"><span>Python · Docker</span><span>v1.0.0</span></div>
+              <h3>PVE Reports Engine</h3>
+              <p>Scheduled PDF reports for Proxmox VE clusters, written for the people who read them: what happened, what needs attention and what to do about it.</p>
+              <ul class="points">
+                <li>Capacity, guests, backups and cluster health, plus an optional Proxmox Backup Server section</li>
+                <li>Weekly, monthly and quarterly reports by email, and any dates on demand from a web portal</li>
+                <li>Read-only API token, and every figure comes from data: what can't be read shows as a dash</li>
+              </ul>
+              <a class="link" href="https://github.com/dzidulajubilee/PVE-Reports-Engine">dzidulajubilee/PVE-Reports-Engine<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+            </div>
+            <div class="slide-visual desk">
+              <img src="assets/img/pve-report.webp" width="530" height="749" loading="lazy" decoding="async"
+                alt="First page of a weekly cluster report with sample data: a summary, items needing attention, key figures and a week timeline per node">
+            </div>
+          </article>
+          <article class="slide" role="group" aria-roledescription="slide" aria-label="5 of 6: UniFi monitoring stack" aria-hidden="true">
+            <div class="slide-text">
+              <div class="meta mono"><span>Python · Docker Compose</span><span>v2.2.0</span></div>
+              <h3>UniFi monitoring stack</h3>
+              <p>Monitoring for UniFi networks. UnPoller collects metrics and the system log, Prometheus and Loki keep 400 days of it, Grafana shows it, and a reporter turns it into PDF reports.</p>
+              <ul class="points">
+                <li>Dashboards for gateway, switches, access points, clients, DPI, sites and firewall</li>
+                <li>Weekly, monthly and quarterly PDF reports, with a portal to make, download and email them</li>
+                <li>One installer, HTTPS throughout, and the controller's certificate pinned</li>
+              </ul>
+              <a class="link" href="https://github.com/dzidulajubilee/unifi-monitoring-stack">dzidulajubilee/unifi-monitoring-stack<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+            </div>
+            <div class="slide-visual panel">
+              <div class="console-bar">
+                <span class="console-title">Terminal <span class="muted">· monitor</span></span>
+              </div>
+<pre class="code term mono"><span class="p">$</span> docker compose ps --format "table {{.Service}}\t{{.Status}}"
+<span class="dim">SERVICE      STATUS</span>
+unpoller     <span class="s">Up 12 days</span>
+prometheus   <span class="s">Up 12 days (healthy)</span>
+loki         <span class="s">Up 12 days (healthy)</span>
+grafana      <span class="s">Up 12 days (healthy)</span>
+reporter     <span class="s">Up 12 days (healthy)</span>
+nginx        <span class="s">Up 12 days</span>
+syslog       <span class="s">Up 12 days</span></pre>
+              <p class="panel-note">Grafana on port 3000 and the reports portal on 8088, both behind nginx with HTTPS</p>
+            </div>
+          </article>
+          <article class="slide" role="group" aria-roledescription="slide" aria-label="6 of 6: Wazuh integrations" aria-hidden="true">
             <div class="slide-text">
               <div class="meta mono"><span>Python</span><span>Wazuh 4.x</span></div>
               <h3>Wazuh integrations</h3>
@@ -306,48 +462,19 @@
             </div>
           </article>
 
-          <article class="slide" role="group" aria-roledescription="slide" aria-label="5 of 5: OT Modbus toolkit" aria-hidden="true">
-            <div class="slide-text">
-              <div class="meta mono"><span>Python</span><span>Modbus TCP</span></div>
-              <h3>OT Modbus toolkit</h3>
-              <p>An inventory tool for industrial networks. It finds Modbus TCP devices on a subnet and works out what each one is.</p>
-              <ul class="points">
-                <li>Fingerprints devices with function code 43/14</li>
-                <li>Falls back to banner grabbing and known register patterns</li>
-                <li>Writes an HTML or CSV report for the asset register</li>
-              </ul>
-              <a class="link" href="https://github.com/dzidulajubilee/OT-Security-Modbus">github.com/dzidulajubilee/OT-Security-Modbus<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
-            </div>
-            <div class="slide-visual panel">
-              <div class="console-bar">
-                <span class="console-title">Terminal <span class="muted">· ot-jump</span></span>
-              </div>
-<pre class="code term mono"><span class="p">$</span> python modbus_toolkit.py --subnet 192.0.2.0/24 \
-    --fingerprint --report html
-<span class="dim">INFO  Scanning subnet 192.0.2.0/24 on ports [502]...</span>
-<span class="dim">INFO  Modbus detected: 192.0.2.21:502</span>
-<span class="dim">INFO  Modbus detected: 192.0.2.37:502</span>
-<span class="dim">INFO  Modbus detected: 192.0.2.52:502</span>
-<span class="dim">INFO  Found 3 Modbus hosts.</span>
-192.0.2.21:502 - Fingerprinted as <span class="s">Schneider Electric</span>
-192.0.2.37:502 - <span class="w">No response to device info request</span>
-192.0.2.52:502 - Fingerprinted as <span class="s">Siemens</span>
-
-HTML saved: modbus_report_20261104_0915.html</pre>
-            </div>
-          </article>
         </div>
 
         <div class="slides-nav">
           <div class="slides-tabs" role="tablist" aria-label="Choose a tool">
-            <button role="tab" aria-selected="true">Pantomath</button>
+            <button role="tab" aria-selected="true">OmenWatch</button>
             <button role="tab" aria-selected="false">Heimdall</button>
             <button role="tab" aria-selected="false">Watcher</button>
+            <button role="tab" aria-selected="false">PVE reports</button>
+            <button role="tab" aria-selected="false">UniFi</button>
             <button role="tab" aria-selected="false">Wazuh</button>
-            <button role="tab" aria-selected="false">Modbus</button>
                       </div>
           <div class="slides-ctrl">
-            <span class="count mono" aria-live="polite"><span data-count>01</span> / 05</span>
+            <span class="count mono" aria-live="polite"><span data-count>01</span> / 06</span>
             <button class="icon-btn" data-prev aria-label="Previous tool"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
             <button class="icon-btn" data-next aria-label="Next tool"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
           </div>
@@ -357,40 +484,50 @@ HTML saved: modbus_report_20261104_0915.html</pre>
       <p class="also">Also contributed to <a href="https://github.com/dzidulajubilee/mwb-linux">mwb-linux</a>, where I added Linux-to-Linux groups, a 2D screen layout and Wayland support. I also wrote a patch for Proxmox's SDN that stops duplicate SNAT rules from stacking up.</p>
     </section>
 
-    <!-- Technology -->
-    <section id="technology" class="section wrap">
-      <header class="section-head">
-        <h2>Hands-on with</h2>
-        <p>Technology I've deployed, configured, fixed or written code against in production.</p>
+    <!-- Sheet 05: Stack and certifications -->
+    <section id="stack" class="section wrap">
+      <header class="sheet-head">
+        <p class="sheet-no mono"><span>Sheet 05</span>Materials</p>
+        <div>
+          <h2>Hands-on with</h2>
+          <p>Technology I've deployed, configured, fixed or written code against in production.</p>
+        </div>
       </header>
+
       <dl class="tech">
-        <div><dt>Networking</dt><dd>Juniper SRX and Junos, UniFi gateways, switching and wireless, VLANs and 802.1Q, IPsec and WireGuard, NAT and zone policy, VRRP with keepalived</dd></div>
-        <div><dt>Security monitoring</dt><dd>Suricata, Wazuh, Yeti, TheHive, Casebender, n8n, abuse.ch and AbuseIPDB feeds, CISA KEV</dd></div>
-        <div><dt>Virtualisation and storage</dt><dd>Proxmox VE with HA and SDN, ZFS, LXC, Docker Compose, rclone offsite backup</dd></div>
-        <div><dt>Network services</dt><dd>Pi-hole, Technitium DNS, nginx, Postfix, OpenDKIM, SPF, DKIM and DMARC</dd></div>
-        <div><dt>Monitoring</dt><dd>Prometheus, Grafana, UnPoller, Dozzle</dd></div>
-        <div><dt>Systems</dt><dd>Debian and Ubuntu, systemd, Debian packaging, Windows Server and Active Directory</dd></div>
+        <div><dt>Networking</dt><dd>Network design, VLANs and 802.1Q, enterprise switching, DNS, DHCP, RADIUS, IPsec and WireGuard, NAT and zone policy, VRRP; Juniper SRX, Cisco, MikroTik, Sophos, UniFi, HP/Aruba</dd></div>
+        <div><dt>Virtualisation</dt><dd>Proxmox VE with HA and SDN, VMware ESXi, XCP-ng, Hyper-V, ZFS, LXC, Docker Compose, Proxmox Backup Server</dd></div>
+        <div><dt>Security</dt><dd>Hardening, patch management, endpoint protection, ZTNA, Suricata, Wazuh, Logpoint, Yeti, TheHive, vulnerability assessment, incident response</dd></div>
+        <div><dt>Monitoring and automation</dt><dd>Zabbix, LibreNMS, Cacti, Smokeping, UnPoller, Prometheus, Loki, Grafana, Shuffle, n8n, Activepieces</dd></div>
+        <div><dt>Systems</dt><dd>Debian and Ubuntu, systemd, Debian packaging, Windows Server, Active Directory and Group Policy</dd></div>
+        <div><dt>Datacentre operations</dt><dd>DCIM and BMS monitoring, SLA-driven operations, SOP and EOP documentation</dd></div>
         <div><dt>Industrial</dt><dd>Modbus TCP, OT network segregation</dd></div>
         <div><dt>Languages</dt><dd>Python, Go, Bash, PowerShell, JavaScript</dd></div>
       </dl>
-    </section>
 
-    <!-- About -->
-    <section id="about" class="section wrap about">
-      <header class="section-head">
-        <h2>About</h2>
-      </header>
-      <div class="about-text">
-        <p>I work where networking, systems administration and security meet. Organisations bring me in to build a network, lock it down, and make sure it recovers when something breaks.</p>
-        <p>I like infrastructure that is boring in the best way. Zones are clearly separated, failover has been tested, and the documentation matches what's actually running. When something does go wrong, I want the cause in writing and a fix on every affected machine, not just the one that fell over.</p>
-        <p>When off-the-shelf tools don't fit, I build my own. The ones above are open source, most under AGPL or MIT.</p>
-      </div>
+      <h3 class="certs-h">Certifications</h3>
+      <ul class="certs">
+        <li><b>Certified in Cybersecurity (CC)</b><span>ISC2</span></li>
+        <li><b>Cybersecurity Professional Certificate</b><span>Google</span></li>
+        <li><b>IT Support Professional Certificate</b><span>Google</span></li>
+        <li><b>Blue Team Junior Analyst</b><span>Security Blue Team</span></li>
+        <li><b>CTI 101</b><span>arcX</span></li>
+        <li><b>Enterprise Information System Security</b><span>BRICS Skills</span></li>
+        <li><b>Certified Phishing Prevention Specialist</b><span>Hack &amp; Fix</span></li>
+        <li><b>Ethical Hacking</b><span>Cisco</span></li>
+        <li><b>MTA: Server Administration</b><span>Microsoft</span></li>
+      </ul>
     </section>
 
     <!-- Contact -->
     <section id="contact" class="section wrap contact">
-      <h2>Get in touch</h2>
-      <p>A network to build or secure, a recovery plan to write, or a question about one of the tools.</p>
+      <header class="sheet-head">
+        <p class="sheet-no mono"><span>Sheet 06</span>Sign-off</p>
+        <div>
+          <h2>Get in touch</h2>
+          <p>A network to build or secure, a platform to make highly available, a recovery plan to write, or a question about one of the tools.</p>
+        </div>
+      </header>
       <ul class="contact-list">
         <li>
           <a href="mailto:dzidulajubilee@gmail.com">
@@ -405,9 +542,9 @@ HTML saved: modbus_report_20261104_0915.html</pre>
           </a>
         </li>
         <li>
-          <a href="https://www.linkedin.com/in/dzidula-g-52b938205" rel="me">
+          <a href="https://www.linkedin.com/in/dzidulagati" rel="me">
             <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-            <span>linkedin.com/in/dzidula-g-52b938205</span>
+            <span>LinkedIn</span>
           </a>
         </li>
       </ul>
@@ -415,12 +552,10 @@ HTML saved: modbus_report_20261104_0915.html</pre>
   </main>
 
   <footer class="footer wrap mono">
-    <span>Dzidula Gati</span>
+    <span>Dzidula Gati · Drawing set, rev C</span>
     <span>Static HTML. No trackers, no third-party requests.</span>
   </footer>
 
-  <script type="importmap">{ "imports": { "three": "./assets/vendor/three.module.min.js" } }</script>
   <script src="assets/main.js" defer></script>
-  <script type="module" src="assets/scene.js"></script>
 </body>
 </html>
